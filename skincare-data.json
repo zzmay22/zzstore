@@ -1,6 +1,6 @@
 {
   "hasInitialized": true,
-  "updatedAt": 1795918711609,
+  "updatedAt": 1795918712695,
   "categories": [
     "TK",
     "精華液",
@@ -481,7 +481,7 @@
       "category": "面膜",
       "volume": "7片",
       "expiryDate": "2029-06-30",
-      "unopenedCount": 1,
+      "unopenedCount": 0,
       "openedCount": 1,
       "openedDates": [
         "2026-11-29"
