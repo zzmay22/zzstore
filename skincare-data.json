@@ -1,6 +1,6 @@
 {
   "hasInitialized": true,
-  "updatedAt": 1797093556383,
+  "updatedAt": 1797159943307,
   "categories": [
     "TK",
     "精華液",
@@ -576,10 +576,8 @@
       "volume": "298g",
       "expiryDate": "2029-04-10",
       "unopenedCount": 3,
-      "openedCount": 1,
-      "openedDates": [
-        "2026-09-04"
-      ]
+      "openedCount": 0,
+      "openedDates": []
     },
     {
       "id": "item-1795251222209-38in",
