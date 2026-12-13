@@ -1,6 +1,6 @@
 {
   "hasInitialized": true,
-  "updatedAt": 1797160723558,
+  "updatedAt": 1797160737587,
   "categories": [
     "TK",
     "精華液",
@@ -389,9 +389,11 @@
       "category": "乳液/乳霜",
       "volume": "15ml",
       "expiryDate": "2027-12-21",
-      "unopenedCount": 4,
-      "openedCount": 0,
-      "openedDates": []
+      "unopenedCount": 3,
+      "openedCount": 1,
+      "openedDates": [
+        "2026-12-13"
+      ]
     },
     {
       "id": "item-1795241668096-5f7x",
