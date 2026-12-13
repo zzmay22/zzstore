@@ -1,6 +1,6 @@
 {
   "hasInitialized": true,
-  "updatedAt": 1797160425168,
+  "updatedAt": 1797160720034,
   "categories": [
     "TK",
     "精華液",
@@ -71,9 +71,11 @@
       "category": "TK",
       "volume": "30ml",
       "expiryDate": "2028-03-16",
-      "unopenedCount": 1,
-      "openedCount": 0,
-      "openedDates": []
+      "unopenedCount": 0,
+      "openedCount": 1,
+      "openedDates": [
+        "2026-12-13"
+      ]
     },
     {
       "id": "item-1794907122043-gw8o",
