@@ -1,6 +1,6 @@
 {
   "hasInitialized": true,
-  "updatedAt": 1797159953425,
+  "updatedAt": 1797159983360,
   "categories": [
     "TK",
     "精華液",
@@ -79,7 +79,7 @@
       "category": "TK",
       "volume": "55ml",
       "expiryDate": "2027-07-10",
-      "unopenedCount": 1,
+      "unopenedCount": 0,
       "openedCount": 1,
       "openedDates": [
         "2026-11-01"
