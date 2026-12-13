@@ -1,6 +1,6 @@
 {
   "hasInitialized": true,
-  "updatedAt": 1797159994028,
+  "updatedAt": 1797159995041,
   "categories": [
     "TK",
     "精華液",
@@ -80,10 +80,8 @@
       "volume": "55ml",
       "expiryDate": "2027-07-10",
       "unopenedCount": 1,
-      "openedCount": 1,
-      "openedDates": [
-        "2026-12-13"
-      ]
+      "openedCount": 0,
+      "openedDates": []
     },
     {
       "id": "item-1794907144955-lum1",
